@@ -1,7 +1,7 @@
 Welcome to the shadowsocks-1 wiki!
 from https://github.com/sibylcloud/shadowsocks-1/wiki/%E8%AF%B4%E6%98%8E%E4%BB%A5%E5%8F%8A%E5%AE%89%E8%A3%85%E6%96%B9%E6%B3%95
 
-说明
+##说明
 
 此程序为 ssshell 的替代品。
 此程序基于 @breakwa11 的 Shadowsocks RSS 多用户版修改而来，在此表示感谢。
