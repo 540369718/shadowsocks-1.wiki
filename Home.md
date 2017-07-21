@@ -1,7 +1,7 @@
 Welcome to the shadowsocks-1 wiki!
 from https://github.com/sibylcloud/shadowsocks-1/wiki/%E8%AF%B4%E6%98%8E%E4%BB%A5%E5%8F%8A%E5%AE%89%E8%A3%85%E6%96%B9%E6%B3%95
 
-##说明
+# 说明
 
 此程序为 ssshell 的替代品。
 此程序基于 @breakwa11 的 Shadowsocks RSS 多用户版修改而来，在此表示感谢。
@@ -22,7 +22,7 @@ from https://github.com/sibylcloud/shadowsocks-1/wiki/%E8%AF%B4%E6%98%8E%E4%BB%A
 云安全，可以上报本地封禁的IP。
 可以自动封禁SS连接密码错误的IP。
 可以接受自动化命令，方便批量管理服务器。
-安装方法
+## 安装方法
 
 参考 https://github.com/breakwa11/shadowsocks-rss/wiki/Server-Setup(manyuser) ，此处以 Ubuntu 为例。
-    apt-get install python-setuptools python-pip
+    `apt-get install python-setuptools python-pip`
