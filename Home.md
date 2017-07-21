@@ -25,5 +25,20 @@ from https://github.com/sibylcloud/shadowsocks-1/wiki/%E8%AF%B4%E6%98%8E%E4%BB%A
 ## 安装方法
 
 参考 https://github.com/breakwa11/shadowsocks-rss/wiki/Server-Setup(manyuser) ，此处以 Ubuntu 为例。
+```
+    apt-get install build-essential
+    wget https://github.com/jedisct1/libsodium/releases/download/1.0.11/libsodium-1.0.11.tar.gz
+    tar xf libsodium-1.0.11.tar.gz && cd libsodium-1.0.11
+    ./configure && make -j2 && make install
+    echo /usr/local/lib > /etc/ld.so.conf.d/usr_local_lib.conf
+    ldconfig
 
-    `apt-get install python-setuptools python-pip git`
+    apt-get install python-setuptools python-pip git
+    pip install cymysql
+
+    git clone -b manyuser https://github.com/glzjin/shadowsocks.git
+    cd shadowsocks
+    cp apiconfig.py userapiconfig.py
+    cp config.json user-config.json
+    
+```
