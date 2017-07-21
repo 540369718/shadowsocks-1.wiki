@@ -25,4 +25,5 @@ from https://github.com/sibylcloud/shadowsocks-1/wiki/%E8%AF%B4%E6%98%8E%E4%BB%A
 ## 安装方法
 
 参考 https://github.com/breakwa11/shadowsocks-rss/wiki/Server-Setup(manyuser) ，此处以 Ubuntu 为例。
-    `apt-get install python-setuptools python-pip`
+
+    `apt-get install python-setuptools python-pip git`
