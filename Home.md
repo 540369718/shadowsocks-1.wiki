@@ -26,6 +26,13 @@ from https://github.com/sibylcloud/shadowsocks-1/wiki/%E8%AF%B4%E6%98%8E%E4%BB%A
 
 参考 https://github.com/breakwa11/shadowsocks-rss/wiki/Server-Setup(manyuser) ，此处以 Ubuntu 为例。
 ```
+    apt-get install vim 
+    vim ~/.vimrc
+        set fileencodings=utf-8,ucs-bom,gb18030,gbk,gb2312,cp936
+        set termencoding=utf-8
+        set encoding=utf-8
+    source ~/.vimrc
+
     apt-get install build-essential
     wget https://github.com/jedisct1/libsodium/releases/download/1.0.11/libsodium-1.0.11.tar.gz
     tar xf libsodium-1.0.11.tar.gz && cd libsodium-1.0.11
